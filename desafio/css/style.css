@@ -170,28 +170,212 @@ table{
     line-height: 1.3;
     margin-bottom: 20px;
 }
-.tabela{
-    width: 1505px;
-    height: 100%;
-    display: flex;
-    box-shadow: 0 0 10px #5a5a5a;
-    background-color: hsl(0, 0%, 100%);
-    padding: 20px;
-    align-items: center;
-    justify-content: center;
-    margin-top: 50px;
-    width: 100%;
-    border-spacing: 50px 0;
-    margin: 0 auto;
-}
-.aulas{
-    width: 350px;
-    padding: 30px;
-    height: 200%;
+.tabela {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 28px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    background-color: hsl(48, 100%, 82%);
+    border-radius: 12px;
     box-sizing: border-box;
-    box-shadow: #000000 0px 0px 10px;
-    background-color: hsl(0, 0%, 100%);
+}
+
+.aulas {
+    min-height: 260px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-sizing: border-box;
     border-radius: 10px;
-    align-items: center;
-    gap: 50px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(90, 90, 90, 0.18);
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.aulas h2 {
+    margin-bottom: 16px;
+    color: hsl(48, 100%, 37%);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.aulas p {
+    flex: 1;
+    margin-bottom: 22px;
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.aulas a {
+    align-self: stretch;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background-color: hsl(48, 100%, 50%);
+    color: #000000;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.aulas a:hover {
+    background-color: hsl(48, 100%, 62%);
+}
+
+.compromisso {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 36px 42px;
+    border-radius: 12px;
+    background-color: hsl(48, 100%, 82%);
+    border-left: 5px solid hsl(48, 100%, 50%);
+    color: #000000;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.compromisso h2 {
+    margin-bottom: 20px;
+    color: hsl(48, 100%, 37%);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+.compromisso p {
+    margin-top: 14px;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.cabecalho a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.cabecalho img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+    margin-right: 15px;
+}
+
+.pagina-aula {
+    width: min(1100px, calc(100% - 40px));
+    margin: 40px auto;
+    color: #000000;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.pagina-aula .hero-aula {
+    padding: 42px;
+    border-radius: 12px;
+    background-color: hsl(48, 100%, 82%);
+    border-bottom: 4px solid hsl(48, 100%, 50%);
+}
+
+.pagina-aula h1 {
+    margin-bottom: 12px;
+    color: hsl(48, 100%, 37%);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+.pagina-aula .subtitulo-aula {
+    max-width: 780px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.conteudo-aula {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.bloco-aula,
+.impacto-aula {
+    padding: 28px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 0 12px rgba(90, 90, 90, 0.25);
+}
+
+.bloco-aula h2,
+.impacto-aula h2 {
+    margin-bottom: 14px;
+    color: hsl(48, 100%, 37%);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 26px;
+}
+
+.bloco-aula p,
+.impacto-aula p,
+.pagina-aula .descricao-aula {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.impacto-aula {
+    grid-column: 1 / -1;
+}
+
+.voltar-aulas {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 14px 24px;
+    border-radius: 8px;
+    background-color: hsl(48, 100%, 50%);
+    color: #000000;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.voltar-aulas:hover {
+    background-color: hsl(48, 100%, 62%);
+}
+
+@media (max-width: 760px) {
+    .cabecalho h1 {
+        font-size: 30px;
+    }
+
+    .cabecalho img {
+        width: 100px;
+        height: 70px;
+    }
+
+    .tabela {
+        grid-template-columns: 1fr;
+    }
+
+    .compromisso {
+        width: calc(100% - 40px);
+        padding: 28px 24px;
+    }
+
+    .conteudo-aula {
+        grid-template-columns: 1fr;
+    }
+
+    .impacto-aula {
+        grid-column: auto;
+    }
+
+    .pagina-aula .hero-aula,
+    .bloco-aula,
+    .impacto-aula {
+        padding: 24px;
+    }
+
+    .pagina-aula h1 {
+        font-size: 32px;
+    }
 }
